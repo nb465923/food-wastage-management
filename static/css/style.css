@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f8f2;
+    color: #26352a;
+}
+
+h1 {
+    background: #218838;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    margin: 0;
+}
+
+body > p {
+    text-align: center;
+    font-size: 18px;
+    color: #218838;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 40px;
+}
+
+button {
+    background: #218838;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #176b2c;
+}
+form {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    width: 100%;
+    margin: 10px 0 0;
+}
+/* Available Food Cards */
+.food-card {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border: 2px solid #218838;
+    text-align: left;
+}
+
+.food-card h3 {
+    color: #218838;
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.food-card p {
+    text-align: left;
+    font-size: 16px;
+    color: #26352a;
+    margin: 12px 0;
+}
+
+.food-card form {
+    max-width: 100%;
+    margin: 15px 0 0;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.food-card button {
+    background: #dc3545;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.food-card button:hover {
+    background: #b02a37;
+}
+.home-buttons {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.home-buttons a {
+    display: inline-block;
+    margin: 10px;
+}

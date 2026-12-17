@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f5e9, #f5fff6);
+}
+
+h1, h2 {
+    color: #237443;
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: 25px auto;
+    padding: 28px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+}
+
+label {
+    display: block;
+    margin: 14px 0 7px;
+    color: #254b32;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #cbdccf;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #27834a;
+}
+
+button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 13px;
+    background: #27834a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1b6035;
+}
+
+a {
+    color: #237443;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+form p {
+    text-align: center;
+}
+
+form a {
+    display: inline-block;
+    margin: 8px;
+}
+
+body > a {
+    display: block;
+    text-align: center;
+    margin: 12px auto;
+}
+.form-links {
+    text-align: center;
+    width: 100%;
+    margin: 20px auto 0;
+}
+
+.form-links p {
+    text-align: center;
+    margin: 12px 0;
+}
+</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Food Wastage Reduction</title>
+</head>
+<body>
+    <h1>Create Your Account</h1>
+    <form method="POST" action="/register">
+        <label>Username:</label>
+<input type="text" name="username" placeholder="Enter username" required>
+<br><br>
+
+<label>Mobile Number:</label>
+<input type="tel" name="mobile" placeholder="Enter mobile number" required>
+<br><br>
+
+        <label>Create Password:</label>
+        <input type="password" name="password" required>
+        <br><br>
+<label>Confirm Password:</label>
+<input type="password" name="confirm_password" placeholder="Confirm password" required>
+<br><br>
+        <label>Register As:</label>
+        <select name="role" required>
+            <option value="">Select Role</option>
+            <option value="donor">Individual Donor</option>
+            <option value="restaurant">Restaurant</option>
+            <option value="recipient">NGO / Recipient</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Create Account</button>
+    </form>
+
+    <div class="form-links">
+    <p>Already have an account? <a href="/login">Login</a></p>
+    
+</body>
+</html>

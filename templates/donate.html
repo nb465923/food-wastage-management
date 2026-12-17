@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate Food</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <h1>Donate Food</h1>
+
+    <h2>Share Your Extra Food</h2>
+    <p>Fill in the details below to help people in need.</p>
+
+    <form action="/donate" method="POST">
+        <label>Food Name:</label><br>
+        <input type="text" name="food_name" required><br><br>
+
+        <label>Food Category:</label><br>
+<select name="category" required>
+    <option value="" selected disabled>Select Category</option>
+    <option value="Veg">Veg</option>
+    <option value="Non Veg">Non Veg</option>
+    <option value="Both">Both</option>
+</select>
+<br><br>
+        <label>Quantity:</label><br>
+        <input type="text" name="quantity" required><br><br>
+
+        <label>Pickup Location:</label><br>
+        <input type="text" name="location" required><br><br>
+
+        <label>Contact Number:</label><br>
+        <input type="tel" name="contact" required><br><br>
+
+        <button type="submit">Submit Donation</button>
+    </form>
+
+    <p><a href="/">Back to Home</a></p>
+
+</body>
+</html>

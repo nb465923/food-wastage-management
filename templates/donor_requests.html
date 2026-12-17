@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Requests</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body><h1>Food Requests Received</h1>
+
+{% if requests_list %}
+    {% for item in requests_list %}
+        <div class="food-card">
+            <h3>{{ item['food_name'] }}</h3>
+            <p><strong>Quantity:</strong> {{ item['quantity'] }}</p>
+            <p><strong>Requested By:</strong> {{ item['recipient_name'] }}</p>
+            <p><strong>Mobile Number:</strong> {{ item['recipient_mobile'] }}</p>
+            <p><strong>Status:</strong> {{ item['status'] }}</p>
+
+            {% if item['status'] == 'Pending' %}
+                <form action="/request-status/{{ item['request_id'] }}/accept" method="POST">
+                    <button type="submit">Accept</button>
+                </form>
+
+                <form action="/request-status/{{ item['request_id'] }}/reject" method="POST">
+                    <button type="submit">Reject</button>
+                </form>
+            {% endif %}
+        </div>
+        <hr>
+    {% endfor %}
+{% else %}
+    <p>No food requests received yet.</p>
+{% endif %}
+
+<p><a href="/available">Back to Available Food</a></p>
+<p><a href="/">Back to Home</a></p>
+
+</body>
+</html>

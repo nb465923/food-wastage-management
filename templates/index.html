@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Wastage Reduction Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>{% if not session.get('user_id') %}
+    <h1>Food Wastage Reduction Management System</h1>
+    <p>Share Food, Spread Happiness!</p>
+
+    <h2>Create Your Account</h2>
+    <p>Please register or login to continue.</p>
+
+    <div class="home-buttons">
+        <a href="/register"><button type="button">Register</button></a>
+        <a href="/login"><button type="button">Login</button></a>
+    </div>
+{% else %}
+    <h1>Food Wastage Reduction Management System</h1>
+    <p>Welcome, {{ session.get('name') }}!</p>
+    <p>Share Food, Spread Happiness!</p>
+
+    <div class="home-buttons">
+        {% if session.get('role') in ['donor', 'restaurant'] %}
+            <a href="/donate"><button type="button">Donate Food</button></a>
+            <a href="/donor-requests"><button type="button">View Food Requests</button></a>
+        {% endif %}
+
+        <a href="/available"><button type="button">View Available Food</button></a>
+
+        {% if session.get('role') == 'recipient' %}
+            <a href="/my-requests"><button type="button">My Food Requests</button></a>
+        {% endif %}
+
+        <a href="/logout"><button type="button">Logout</button></a>
+    </div>
+{% endif %}
+
+</body>
+</html>
